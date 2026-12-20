@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="NOVA ESTATE — концептуальне агентство преміальної нерухомості.">
+  <title>NOVA ESTATE — Простір для вашого нового життя</title>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Перейти до основного вмісту</a>
+
+  <header class="header" id="header">
+    <a class="brand" href="#hero" aria-label="NOVA ESTATE, на головну">
+      <span>NOVA</span>
+      <span>ESTATE</span>
+    </a>
+    <nav class="nav" aria-label="Головна навігація" id="mainNav">
+      <a href="#catalog">Нерухомість</a>
+      <a href="#about">Про нас</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+    <a class="header-contact" href="#contacts">Звʼязатися <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Відкрити меню">
+      <span></span><span></span>
+    </button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="hero" aria-labelledby="hero-title">
+      <img class="hero-media" src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=2200&q=88" alt="Сучасна мінімалістична резиденція з панорамними вікнами">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">Концептуальне агентство нерухомості</p>
+        <h1 id="hero-title">Простір для<br>вашого нового життя</h1>
+        <div class="hero-bottom">
+          <p>Добираємо простори, де архітектура, світло та приватність утворюють особливий ритм життя.</p>
+          <a class="button button-light" href="#catalog">Переглянути нерухомість <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog" aria-labelledby="catalog-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow dark">Добірка об’єктів</p>
+          <h2 id="catalog-title">Житло з характером</h2>
+        </div>
+        <p class="section-count"><span id="resultCount">9</span> демонстраційних об’єктів</p>
+      </div>
+
+      <div class="filters" aria-label="Фільтри нерухомості">
+        <label class="search-field">
+          <span class="sr-only">Пошук за назвою</span>
+          <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="searchInput" type="search" placeholder="Пошук за назвою" autocomplete="off">
+        </label>
+        <label class="filter-field">
+          <span>Тип</span>
+          <select id="typeFilter">
+            <option value="all">Усі типи</option>
+            <option value="Квартира">Квартира</option>
+            <option value="Пентхаус">Пентхаус</option>
+            <option value="Заміський будинок">Заміський будинок</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Ціна</span>
+          <select id="priceFilter">
+            <option value="all">Будь-яка ціна</option>
+            <option value="under15">До 15 млн ₴</option>
+            <option value="15to30">15–30 млн ₴</option>
+            <option value="over30">Понад 30 млн ₴</option>
+          </select>
+        </label>
+        <label class="filter-field">
+          <span>Кімнати</span>
+          <select id="roomsFilter">
+            <option value="all">Будь-яка</option>
+            <option value="1">1 кімната</option>
+            <option value="2">2 кімнати</option>
+            <option value="3">3 кімнати</option>
+            <option value="4">4+ кімнати</option>
+          </select>
+        </label>
+        <button class="favorites-filter" id="favoritesFilter" type="button" aria-pressed="false">
+          <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path></svg>
+          Обране
+        </button>
+      </div>
+
+      <div class="property-grid" id="propertyGrid" aria-live="polite"></div>
+      <div class="empty-state" id="emptyState" hidden>
+        <p>За вашим запитом об’єктів не знайдено.</p>
+        <button type="button" id="resetFilters">Скинути фільтри</button>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="about-media">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1400&q=88" alt="Витончений інтер’єр у нейтральних тонах">
+        <div class="about-stamp" aria-hidden="true">
+          <span>NOVA</span><span>ESTATE</span>
+        </div>
+      </div>
+      <div class="about-content">
+        <p class="eyebrow dark">Філософія простору</p>
+        <h2 id="about-title">Менше — але краще.</h2>
+        <p class="about-lead">Ми створюємо добірку нерухомості для тих, хто цінує точність деталей, тишу та автентичність архітектури.</p>
+        <div class="advantages">
+          <article><span>01</span><h3>Індивідуальний підбір</h3><p>Уточнюємо ритм життя та знаходимо простір, що відображає ваші звички.</p></article>
+          <article><span>02</span><h3>Архітектурний погляд</h3><p>Оцінюємо об’єкти через призму пропорцій, матеріалів, світла та оточення.</p></article>
+          <article><span>03</span><h3>Прозорий супровід</h3><p>Пояснюємо кожен крок простою мовою та залишаємо рішення за вами.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contacts section" id="contacts" aria-labelledby="contacts-title">
+      <div class="contacts-heading">
+        <p class="eyebrow">Індивідуальна консультація</p>
+        <h2 id="contacts-title">Знайдемо простір<br>саме для вас</h2>
+      </div>
+      <form class="contact-form" id="contactForm" novalidate>
+        <div class="form-row">
+          <label for="name">Ім’я</label>
+          <input id="name" name="name" type="text" autocomplete="name" placeholder="Ваше ім’я" aria-describedby="nameError">
+          <span class="field-error" id="nameError"></span>
+        </div>
+        <div class="form-row">
+          <label for="phone">Телефон</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+380" aria-describedby="phoneError">
+          <span class="field-error" id="phoneError"></span>
+        </div>
+        <div class="form-row">
+          <label for="comment">Коментар</label>
+          <textarea id="comment" name="comment" rows="3" placeholder="Розкажіть, що має бути у вашому майбутньому житті"></textarea>
+        </div>
+        <button class="button button-light" type="submit">Надіслати запит <span aria-hidden="true">↗</span></button>
+        <p class="form-notice" id="formNotice" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#hero" aria-label="NOVA ESTATE, на головну"><span>NOVA</span><span>ESTATE</span></a>
+    <nav class="footer-nav" aria-label="Навігація у підвалі">
+      <a href="#catalog">Нерухомість</a><a href="#about">Про нас</a><a href="#contacts">Контакти</a>
+    </nav>
+    <div class="footer-contact">
+      <p>Демонстраційний проєкт</p>
+      <p>Київ · концептуальна локація</p>
+    </div>
+    <div class="socials" aria-label="Соціальні мережі">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (відкривається в новій вкладці)">Ig</a>
+      <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook (відкривається в новій вкладці)">Fb</a>
+      <a href="https://www.pinterest.com/" target="_blank" rel="noopener noreferrer" aria-label="Pinterest (відкривається в новій вкладці)">Pi</a>
+    </div>
+  </footer>
+
+  <dialog class="property-dialog" id="propertyDialog" aria-labelledby="dialogTitle">
+    <button class="dialog-close" type="button" aria-label="Закрити детальний перегляд">×</button>
+    <div class="dialog-layout">
+      <div class="dialog-gallery">
+        <div class="dialog-main-image"><img id="dialogMainImage" src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1400&q=85" alt="Резиденція «Лісова»: основний вигляд"></div>
+        <div class="dialog-thumbs" id="dialogThumbs"></div>
+      </div>
+      <div class="dialog-details">
+        <p class="eyebrow dark" id="dialogType"></p>
+        <h2 id="dialogTitle"></h2>
+        <p class="dialog-description" id="dialogDescription"></p>
+        <dl class="dialog-specs" id="dialogSpecs"></dl>
+        <div class="dialog-action">
+          <div><span>Демонстраційна ціна</span><strong id="dialogPrice"></strong></div>
+          <button class="button button-dark" id="dialogRequest" type="button">Залишити заявку <span aria-hidden="true">↗</span></button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
